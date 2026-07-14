@@ -1,0 +1,4 @@
+# quiet_hours: how long before deemed quiet and eligible for reclaiming?
+# Default: 24h
+# 720h = 30d, chosen to represent truly rather dead projects.
+quiet_hours = 720
