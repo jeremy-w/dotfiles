@@ -21,12 +21,11 @@ Also triggers on phrases like "write a commit", "commit message", "generate comm
 Diff: new endpoint for user profile.
 
 ```
-feat(api): add GET /users/:id/profile
+feat(api): add GET /users/:id/profile (PROJ-128)
 
 Mobile client needs profile data without the full user payload
 to reduce LTE bandwidth on cold-launch screens.
 
-Closes #128
 ```
 
 Diff: breaking API rename.

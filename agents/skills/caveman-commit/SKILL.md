@@ -22,7 +22,9 @@ Write commit messages terse and exact. Conventional Commits format. No fluff. Wh
 - Add body only for: non-obvious *why*, breaking changes, migration notes, linked issues
 - Wrap at 72 chars
 - Bullets `-` not `*`
-- Reference issues/PRs at end: `Closes #42`, `Refs #17`
+- Put the issue key in the subject as a suffix: `fix: handle retries (BEES-123)`.
+- Use a closing/reference trailer only when the tracker requires it or the
+  commit must trigger automation; do not default to a standalone issue trailer.
 
 **What NEVER goes in:**
 - "This commit does X", "I", "we", "now", "currently" — the diff says what
@@ -37,12 +39,11 @@ Diff: new endpoint for user profile with body explaining the why
 - ❌ "feat: add a new endpoint to get user profile information from the database"
 - ✅
   ```
-  feat(api): add GET /users/:id/profile
+  feat(api): add GET /users/:id/profile (PROJ-128)
 
   Mobile client needs profile data without the full user payload
   to reduce LTE bandwidth on cold-launch screens.
 
-  Closes #128
   ```
 
 Diff: breaking API change
