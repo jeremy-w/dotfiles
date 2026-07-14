@@ -17,6 +17,13 @@
 	path = "~/git/wintriad/sectigo/.gitconfig"
 [pack]
 	threads = 0
+[blame]
+# Conventional name for the ignore file.
+ignoreRevsFile = .git-blame-ignore-revs
+# Append ? to lines modified by an ignored commit and attributed to a previous commit.
+markIgnoredLines = true
+# Append * to lines modified by an ignored commit where no earlier modifying commit found.
+markUnblamableLines = true
 [diff]
 	renamelimit = 0
 	compactionHeuristic = true
