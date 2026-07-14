@@ -369,7 +369,7 @@
   },
   "editor.formatOnSaveMode": "modificationsIfAvailable",
   "cSpell.enabled": false,
-  "python.defaultInterpreterPath": "python3",
+  "python.defaultInterpreterPath": "/opt/homebrew/bin/python3",
   "python.analysis.extraPaths": [
     "/usr/local/Cellar/python@3.11/3.11.7_1/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/"
   ],
@@ -437,5 +437,6 @@
   "yaml.disableSchemaDetection": []
   "search.useGlobalIgnoreFiles": true,
   "search.useParentIgnoreFiles": true,
-  "search.experimental.useIgnoreFilesInFindFiles": true
+  "search.experimental.useIgnoreFilesInFindFiles": true,
+  "workbench.secondarySideBar.defaultVisibility": "hidden"
 }
