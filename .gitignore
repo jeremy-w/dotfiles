@@ -35,3 +35,10 @@ config/glab-cli/
 
 # Ignore very machine-specific container setup
 config/containers/*podman*
+
+# PACKER
+# Packer doesn't understand that XDG_CACHE_HOME is a thing.
+# [Download plugins to ~/.local/share/packer instead of ~/.config/packer · Issue #219 · hashicorp/packer-plugin-sdk](https://github.com/hashicorp/packer-plugin-sdk/issues/219)
+config/packer
+# This would hold actual user-created config files.
+!config/packer/config/
