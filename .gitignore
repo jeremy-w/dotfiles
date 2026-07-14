@@ -37,6 +37,11 @@ config/mmc-get/
 config/swi-prolog/
 config/glab-cli/
 
+# Ignore most Docker Agent (FKA cagent) files.
+config/cagent/*
+!config/cagent/config.yaml
+!config/cagent/themes/
+
 # Ignore very machine-specific container setup
 config/containers/*podman*
 
