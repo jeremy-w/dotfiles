@@ -25,7 +25,8 @@ function sectigo-self-blocked --description 'PRs that we need to unblock ourselv
         sectigo/isara-advance-cd-production \
         sectigo/isara-advance-planning \
         sectigo/isara-advance \
-        sectigo/napoleon-app-infra
+        sectigo/napoleon-app-infra \
+        sectigo/isara-advance-smoke-tests
 
     # The advanced search type (ISSUE_ADVANCED) is what supports nested OR groups like
     # the web UI does; the default ISSUE search type returns 0 for them.
