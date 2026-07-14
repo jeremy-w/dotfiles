@@ -100,7 +100,11 @@ backends.ssh.program = "/Applications/1Password.app/Contents/MacOS/op-ssh-sign"
 backends.ssh.allowed-signers = "~/.ssh/allowed_signers"
 
 [snapshot]
-auto-update-stale = true
+# This can interact poorly when you have agents working in multiple workspaces
+# simultaneously.
+#
+# See: https://github.com/jj-vcs/jj/issues/7229#issuecomment-4914214736
+#auto-update-stale = true
 
 [template-aliases]
 # Via: https://ddbeck.com/notes/jj-git-push-bookmark-template/
