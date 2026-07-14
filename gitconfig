@@ -111,6 +111,7 @@ markUnblamableLines = true
 	format = ssh
 [gpg "ssh"]
 	program = /Applications/1Password.app/Contents/MacOS/op-ssh-sign
+	allowedSignersFile = /Users/jeremy/.ssh/allowed_signers
 [commit]
 	gpgsign = true
 	verbose = true
