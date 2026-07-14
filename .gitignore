@@ -59,6 +59,7 @@ claude/remote-settings.*
 claude/plugins/cache/
 claude/plugins/plugin-directory-cache*
 claude/plugins/synced/
+claude/skills/.trash/
 # Various state details
 claude/plugins/.install-manifests
 claude/plugins/store/
