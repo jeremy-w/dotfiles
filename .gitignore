@@ -28,6 +28,9 @@ config/yarn/link/
 # Ditto nvm
 config/nvm/
 
+# It's basically all local machine & auth state.
+config/stripe/
+
 # Ignore various things that don't really have any config.
 config/mmc-doc/
 config/mmc-get/
