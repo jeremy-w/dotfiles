@@ -60,6 +60,14 @@ diff-args = ["--color=always", "$left", "$right"]
 # Use like: jj git fetch && jj rebase -s 'rtarg(staging)' -o staging
 'rtarg(b)' = 'roots(mine() ~ ::b) & mutable()'
 
+# Random empties that got left around that I'm able to delete.
+# Usually used as `jj abandon -r dross`.
+'dross' = '''
+  mutable() & empty() & description(exact:"")
+  ~ bookmarks()
+  ~ working_copies()
+'''
+
 [revsets]
 # Reference:
 # https://github.com/jj-vcs/jj/blob/main/cli/src/config/revsets.toml
