@@ -72,6 +72,7 @@
 	ci = commit
 	st = status
 	p = pull --rebase --ff-only
+	fetch-notes = fetch origin +refs/notes/*:refs/notes/*
 	lg = log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit --date=relative
 	lgg = log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit --date=relative --name-status
 	ll = log --pretty=format:"%C(yellow)%h%Cred%d\\ %Creset%s%Cblue\\ [%cn]" --decorate --numstat
@@ -97,8 +98,6 @@
 	useHttpPath = true
 [help]
 	autoCorrect = prompt
-[remote "origin"]
-	fetch = +refs/notes/*:refs/notes/*
 [maintenance]
 	repo = /Users/jeremy/git/play-by-the-writing
 [gpg]
