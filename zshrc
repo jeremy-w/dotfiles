@@ -99,8 +99,14 @@ setopt csh_null_glob
 
 # Don't allow clobbering files on first shot with redirection, but make
 # it easy to clobber on second though via history.
-setopt noclobber
+# You can also intentionally clobber using `>| clobber_me.txt` or
+# `| tee clobber-me.txt`.
+#
+# 2026-10-16: Disabling this as it keeps tripping up AI agents.
+#setopt noclobber
 setopt hist_allow_clobber
+# But allow >> to create files when noclobber is on.
+setopt append_create
 
 # Don't let me accidentally ^D out of my shell. Ignore till 10th press.
 setopt ignore_eof
