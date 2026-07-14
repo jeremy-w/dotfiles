@@ -40,6 +40,7 @@ tags
 .hg
 .svn
 CVS
+.worktrees
 
 # automatic backup files
 *~.nib
