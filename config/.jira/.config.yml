@@ -1,0 +1,14 @@
+installation: Local
+server: https://projects.sectigo.net
+login: jeremy.sherman
+
+# XXX: You must export JIRA_API_TOKEN with your PAT Bearer token as well.
+auth_type: mtls
+
+mtls:
+  ca_cert: /Users/jeremy/.mTLS/projects.sectigo.net.pem
+  client_cert: /Users/jeremy/.mTLS/jeremy.sherman@sectigo.com.cer.pem
+  client_key: /Users/jeremy/.mTLS/jeremy.sherman@sectigo.com.key.pem
+
+project:
+  key: NAP
