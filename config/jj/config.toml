@@ -37,8 +37,6 @@ tug- = ["bookmark", "move", "--from", "heads(::@- & bookmarks())", "--to", "@-"]
 [git]
 # Prevent pushing work in progress or anything explicitly labeled "private"
 private-commits = "description('WIP:*') | description('private:*') | description('*DO_NOT_COMMIT*')"
-# Wait to sign till push, so we get one key access request for the whole batch.
-sign-on-push = true
 # Don't create a local bookmark for the remote default branch. Usually push is
 # disabled anyway, and it just gives one more thing that can get out of sync
 # with upstream.
@@ -65,6 +63,9 @@ diff-args = ["--color=always", "$left", "$right"]
 [revsets]
 # Reference:
 # https://github.com/jj-vcs/jj/blob/main/cli/src/config/revsets.toml
+
+# Wait to sign till push, so we get one key access request for the whole batch.
+git-sign-on-push = "~signed() & mine()"
 
 # Prioritize the current bookmark
 short-prefixes = "(trunk()..@)::"
