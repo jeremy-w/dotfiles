@@ -1,14 +1,1448 @@
-installation: Local
-server: https://projects.sectigo.net
-login: jeremy.sherman
-
-# XXX: You must export JIRA_API_TOKEN with your PAT Bearer token as well.
-auth_type: mtls
-
-mtls:
-  ca_cert: /Users/jeremy/.mTLS/projects.sectigo.net.pem
-  client_cert: /Users/jeremy/.mTLS/jeremy.sherman@sectigo.com.cer.pem
-  client_key: /Users/jeremy/.mTLS/jeremy.sherman@sectigo.com.key.pem
-
+auth_type: basic
+board:
+    id: 208
+    name: NAP board
+    type: kanban
+epic:
+    name: customfield_10011
+    link: customfield_10014
+installation: Cloud
+issue:
+    fields:
+        custom:
+            - name: Next Scheduled Meeting
+              key: customfield_10510
+              schema:
+                datatype: date
+            - name: Next Milestone Date
+              key: customfield_10500
+              schema:
+                datatype: date
+            - name: Justification
+              key: customfield_10501
+              schema:
+                datatype: option
+            - name: Project Committed Date
+              key: customfield_10502
+              schema:
+                datatype: date
+            - name: Revenue Generator
+              key: customfield_10503
+              schema:
+                datatype: option
+            - name: Impact Assessment
+              key: customfield_10504
+              schema:
+                datatype: string
+            - name: Requesting Department
+              key: customfield_10505
+              schema:
+                datatype: option
+            - name: Account Executive
+              key: customfield_10506
+              schema:
+                datatype: string
+            - name: Customer Type
+              key: customfield_10507
+              schema:
+                datatype: option
+            - name: Account Manager (Renewal)
+              key: customfield_10508
+              schema:
+                datatype: string
+            - name: PS Package Type
+              key: customfield_10509
+              schema:
+                datatype: array
+                items: option
+            - name: Tenable State
+              key: customfield_10470
+              schema:
+                datatype: string
+            - name: dora_id_status_date
+              key: customfield_10350
+              schema:
+                datatype: datetime
+            - name: Tenable Source
+              key: customfield_10471
+              schema:
+                datatype: string
+            - name: Commissioning Business Unit
+              key: customfield_10351
+              schema:
+                datatype: array
+                items: string
+            - name: Tenable First Found
+              key: customfield_10472
+              schema:
+                datatype: string
+            - name: dora_rfq_status_date
+              key: customfield_10352
+              schema:
+                datatype: datetime
+            - name: Tenable Operating System
+              key: customfield_10473
+              schema:
+                datatype: string
+            - name: dora_qa_status_date
+              key: customfield_10353
+              schema:
+                datatype: datetime
+            - name: Tenable MS Bulletin
+              key: customfield_10474
+              schema:
+                datatype: string
+            - name: Customer Name
+              key: customfield_10354
+              schema:
+                datatype: array
+                items: string
+            - name: Tenable CVSSv3 Temporal Score
+              key: customfield_10475
+              schema:
+                datatype: string
+            - name: Budget
+              key: customfield_10355
+              schema:
+                datatype: option
+            - name: Tenable CVSSv3 Base Score
+              key: customfield_10476
+              schema:
+                datatype: string
+            - name: Incident manager
+              key: customfield_10234
+              schema:
+                datatype: user
+            - name: Cost
+              key: customfield_10356
+              schema:
+                datatype: number
+            - name: Tenable Solution
+              key: customfield_10477
+              schema:
+                datatype: string
+            - name: dora_sfd_status_date
+              key: customfield_10346
+              schema:
+                datatype: datetime
+            - name: Tenable Port
+              key: customfield_10467
+              schema:
+                datatype: string
+            - name: dora_c_status_date
+              key: customfield_10347
+              schema:
+                datatype: datetime
+            - name: Tenable CVSSv2 Temporal Score
+              key: customfield_10468
+              schema:
+                datatype: string
+            - name: dora_cr_status_date
+              key: customfield_10348
+              schema:
+                datatype: datetime
+            - name: Tenable.sc Repository Name
+              key: customfield_10469
+              schema:
+                datatype: string
+            - name: dora_d_status_date
+              key: customfield_10349
+              schema:
+                datatype: datetime
+            - name: Tenable BID
+              key: customfield_10460
+              schema:
+                datatype: string
+            - name: Tenable Vulnerability Title
+              key: customfield_10461
+              schema:
+                datatype: string
+            - name: dora_dd_status_date
+              key: customfield_10340
+              schema:
+                datatype: datetime
+            - name: Tenable.sc Repository ID
+              key: customfield_10462
+              schema:
+                datatype: string
+            - name: First Time/Date of Incident
+              key: customfield_10341
+              schema:
+                datatype: datetime
+            - name: Tenable NetBIOS Name
+              key: customfield_10463
+              schema:
+                datatype: string
+            - name: Work Flow Type
+              key: customfield_10342
+              schema:
+                datatype: option
+            - name: Approvals
+              key: customfield_10101
+              schema:
+                datatype: sd-approvals
+            - name: Tenable IPv4
+              key: customfield_10464
+              schema:
+                datatype: string
+            - name: API Request
+              key: customfield_10343
+              schema:
+                datatype: string
+            - name: Tenable FQDN
+              key: customfield_10465
+              schema:
+                datatype: string
+            - name: DCV Method
+              key: customfield_10344
+              schema:
+                datatype: option
+            - name: Tenable IPv6
+              key: customfield_10466
+              schema:
+                datatype: string
+            - name: CBU
+              key: customfield_10345
+              schema:
+                datatype: option
+            - name: Vulnerabilities Low Count
+              key: customfield_10456
+              schema:
+                datatype: number
+            - name: QA Type
+              key: customfield_10335
+              schema:
+                datatype: option
+            - name: Vulnerabilities Medium Count
+              key: customfield_10457
+              schema:
+                datatype: number
+            - name: Description of Changes
+              key: customfield_10336
+              schema:
+                datatype: string
+            - name: Sectigo (Internal) Status
+              key: customfield_10458
+              schema:
+                datatype: option
+            - name: Request Type
+              key: customfield_10337
+              schema:
+                datatype: option
+            - name: Tenable Plugin Output
+              key: customfield_10459
+              schema:
+                datatype: string
+            - name: API Response
+              key: customfield_10338
+              schema:
+                datatype: string
+            - name: Browser URL / API Endpoint
+              key: customfield_10339
+              schema:
+                datatype: string
+            - name: Waived Until
+              key: customfield_10450
+              schema:
+                datatype: date
+            - name: Waiver Request Reason
+              key: customfield_10451
+              schema:
+                datatype: string
+            - name: Test Script
+              key: customfield_10330
+              schema:
+                datatype: string
+            - name: High Risk
+              key: customfield_10452
+              schema:
+                datatype: option
+            - name: Resolution Comment
+              key: customfield_10331
+              schema:
+                datatype: string
+            - name: Waiver Requested Date
+              key: customfield_10453
+              schema:
+                datatype: date
+            - name: Committed Customer Date
+              key: customfield_10332
+              schema:
+                datatype: date
+            - name: Source System Internal Id
+              key: customfield_10454
+              schema:
+                datatype: string
+            - name: QA Post-Deployment
+              key: customfield_10333
+              schema:
+                datatype: option
+            - name: Vulnerabilities Critical Count
+              key: customfield_10455
+              schema:
+                datatype: number
+            - name: QA Pre-Deployment Approval
+              key: customfield_10334
+              schema:
+                datatype: option
+            - name: Test Results
+              key: customfield_10324
+              schema:
+                datatype: string
+            - name: Key KPI
+              key: customfield_10445
+              schema:
+                datatype: option
+            - name: Stakeholders
+              key: customfield_10325
+              schema:
+                datatype: string
+            - name: KPI Impact
+              key: customfield_10446
+              schema:
+                datatype: number
+            - name: _Story Points
+              key: customfield_10326
+              schema:
+                datatype: string
+            - name: Benefitting LOBs
+              key: customfield_10447
+              schema:
+                datatype: array
+                items: option
+            - name: Approving Manager
+              key: customfield_10327
+              schema:
+                datatype: user
+            - name: Benefit(s) Realized
+              key: customfield_10448
+              schema:
+                datatype: string
+            - name: Assigned Tester
+              key: customfield_10328
+              schema:
+                datatype: user
+            - name: Vulnerabilities High Count
+              key: customfield_10449
+              schema:
+                datatype: number
+            - name: Change Rollback Plan
+              key: customfield_10329
+              schema:
+                datatype: string
+            - name: Protocols
+              key: customfield_10560
+              schema:
+                datatype: array
+                items: option
+            - name: Sectigo DevOps Modules
+              key: customfield_10561
+              schema:
+                datatype: array
+                items: option
+            - name: Device Name
+              key: customfield_10440
+              schema:
+                datatype: string
+            - name: Request participants
+              key: customfield_10562
+              schema:
+                datatype: array
+                items: user
+            - name: Project Team
+              key: customfield_10320
+              schema:
+                datatype: array
+                items: user
+            - name: Bypass Review Reason
+              key: customfield_10441
+              schema:
+                datatype: string
+            - name: Issue colour
+              key: customfield_10563
+              schema:
+                datatype: string
+            - name: Rework/s
+              key: customfield_10321
+              schema:
+                datatype: string
+            - name: Level of Effort (in Hrs)
+              key: customfield_10442
+              schema:
+                datatype: string
+            - name: Story Points
+              key: customfield_10200
+              schema:
+                datatype: number
+            - name: End Date
+              key: customfield_10564
+              schema:
+                datatype: date
+            - name: Change Execution Steps
+              key: customfield_10322
+              schema:
+                datatype: string
+            - name: Goals
+              key: customfield_10443
+              schema:
+                datatype: option
+            - name: Agent Sessions
+              key: customfield_10201
+              schema:
+                datatype: array
+                items: admin.customfield.type.agent.sessions.name
+            - name: Deployment Date
+              key: customfield_10323
+              schema:
+                datatype: date
+            - name: Change type
+              key: customfield_10444
+              schema:
+                datatype: option
+            - name: T-shirt Size
+              key: customfield_10313
+              schema:
+                datatype: option
+            - name: Ease of Exploitation
+              key: customfield_10434
+              schema:
+                datatype: option
+            - name: Street Address
+              key: customfield_10555
+              schema:
+                datatype: string
+            - name: Service Degradation
+              key: customfield_10314
+              schema:
+                datatype: array
+                items: option
+            - name: Fix Complexity
+              key: customfield_10435
+              schema:
+                datatype: option
+            - name: State/Province
+              key: customfield_10556
+              schema:
+                datatype: string
+            - name: Zip/Postal Code
+              key: customfield_10557
+              schema:
+                datatype: string
+            - name: Repository
+              key: customfield_10315
+              schema:
+                datatype: array
+                items: option
+            - name: Acceptance Criteria
+              key: customfield_10436
+              schema:
+                datatype: string
+            - name: Country
+              key: customfield_10558
+              schema:
+                datatype: string
+            - name: Status pages
+              key: customfield_10316
+              schema:
+                datatype: array
+                items: string
+            - name: Impact
+              key: customfield_10437
+              schema:
+                datatype: option
+            - name: Certificate Discovery
+              key: customfield_10559
+              schema:
+                datatype: array
+                items: option
+            - name: Partner Name (Organization)
+              key: customfield_10317
+              schema:
+                datatype: string
+            - name: Risk Level
+              key: customfield_10438
+              schema:
+                datatype: option
+            - name: Product Manangement Priority
+              key: customfield_10318
+              schema:
+                datatype: option
+            - name: Fix Priority
+              key: customfield_10439
+              schema:
+                datatype: option
+            - name: Blocked Reason
+              key: customfield_10319
+              schema:
+                datatype: string
+            - name: Dedicated Sectigo Public Issuing CA(s)
+              key: customfield_10550
+              schema:
+                datatype: option
+            - name: Sitelock Ticket Type
+              key: customfield_10430
+              schema:
+                datatype: option
+            - name: Public Certificates
+              key: customfield_10551
+              schema:
+                datatype: array
+                items: option
+            - name: Behavior Regression
+              key: customfield_10310
+              schema:
+                datatype: array
+                items: option
+            - name: Product Ownership
+              key: customfield_10431
+              schema:
+                datatype: option
+            - name: Premier Support
+              key: customfield_10552
+              schema:
+                datatype: option
+            - name: QA Priority
+              key: customfield_10311
+              schema:
+                datatype: number
+            - name: End Date
+              key: customfield_10432
+              schema:
+                datatype: date
+            - name: Private Certificates
+              key: customfield_10553
+              schema:
+                datatype: array
+                items: option
+            - name: Customer Impacted by Production Issue
+              key: customfield_10312
+              schema:
+                datatype: array
+                items: option
+            - name: Code Owner
+              key: customfield_10433
+              schema:
+                datatype: user
+            - name: Additional Domain Name(s)
+              key: customfield_10554
+              schema:
+                datatype: string
+            - name: Date Controlled
+              key: customfield_10423
+              schema:
+                datatype: date
+            - name: 3rd Party Integration
+              key: customfield_10544
+              schema:
+                datatype: array
+                items: option
+            - name: Affected stakeholders
+              key: customfield_10302
+              schema:
+                datatype: string
+            - name: Project Sponsor
+              key: customfield_10424
+              schema:
+                datatype: user
+            - name: Primary Administrator
+              key: customfield_10545
+              schema:
+                datatype: string
+            - name: Expected result
+              key: customfield_10303
+              schema:
+                datatype: string
+            - name: Project Status
+              key: customfield_10425
+              schema:
+                datatype: option
+            - name: Additional Administrator(s)
+              key: customfield_10546
+              schema:
+                datatype: string
+            - name: Actual result
+              key: customfield_10304
+              schema:
+                datatype: string
+            - name: Start Date
+              key: customfield_10426
+              schema:
+                datatype: date
+            - name: CA ID(s) / ServiceCore
+              key: customfield_10547
+              schema:
+                datatype: string
+            - name: Support Ticket
+              key: customfield_10305
+              schema:
+                datatype: string
+            - name: External issue ID
+              key: customfield_10427
+              schema:
+                datatype: string
+            - name: Currency
+              key: customfield_10548
+              schema:
+                datatype: option
+            - name: Due Date
+              key: customfield_10306
+              schema:
+                datatype: date
+            - name: Requires External Documentation
+              key: customfield_10428
+              schema:
+                datatype: option
+            - name: Partner Account Manager Details
+              key: customfield_10549
+              schema:
+                datatype: string
+            - name: Block the Release
+              key: customfield_10307
+              schema:
+                datatype: string
+            - name: Code Tester
+              key: customfield_10429
+              schema:
+                datatype: user
+            - name: System Outage
+              key: customfield_10308
+              schema:
+                datatype: array
+                items: option
+            - name: WHMCS Store
+              key: customfield_10309
+              schema:
+                datatype: array
+                items: option
+            - name: Service Account Manager (SAM)
+              key: customfield_10540
+              schema:
+                datatype: string
+            - name: Date Fixed
+              key: customfield_10420
+              schema:
+                datatype: date
+            - name: Other Products/Features
+              key: customfield_10541
+              schema:
+                datatype: array
+                items: option
+            - name: _Risk Level
+              key: customfield_10421
+              schema:
+                datatype: option
+            - name: Does Customer Have An Account?
+              key: customfield_10542
+              schema:
+                datatype: string
+            - name: Affected workflow
+              key: customfield_10300
+              schema:
+                datatype: string
+            - name: Date Reported
+              key: customfield_10422
+              schema:
+                datatype: date
+            - name: Primary Domain Name
+              key: customfield_10543
+              schema:
+                datatype: string
+            - name: What do we want?
+              key: customfield_10301
+              schema:
+                datatype: string
+            - name: Sectigo Built Integrations
+              key: customfield_10533
+              schema:
+                datatype: array
+                items: option
+            - name: Vulnerable Part
+              key: customfield_10412
+              schema:
+                datatype: array
+                items: string
+            - name: Private CA Required?
+              key: customfield_10534
+              schema:
+                datatype: option
+            - name: Endpoint
+              key: customfield_10413
+              schema:
+                datatype: array
+                items: string
+            - name: Customer Contact E-mail
+              key: customfield_10535
+              schema:
+                datatype: string
+            - name: Vulnerable Host
+              key: customfield_10414
+              schema:
+                datatype: string
+            - name: PS Partner
+              key: customfield_10536
+              schema:
+                datatype: option
+            - name: _Fix Complexity
+              key: customfield_10415
+              schema:
+                datatype: option
+            - name: Payload
+              key: customfield_10416
+              schema:
+                datatype: string
+            - name: Sectigo Agents
+              key: customfield_10537
+              schema:
+                datatype: array
+                items: option
+            - name: Bug Type
+              key: customfield_10417
+              schema:
+                datatype: array
+                items: string
+            - name: From Partner?
+              key: customfield_10538
+              schema:
+                datatype: option
+            - name: _Fix Priority
+              key: customfield_10418
+              schema:
+                datatype: option
+            - name: Customer Availability
+              key: customfield_10539
+              schema:
+                datatype: string
+            - name: _Impact
+              key: customfield_10419
+              schema:
+                datatype: option
+            - name: Legal Entity Name
+              key: customfield_10530
+              schema:
+                datatype: string
+            - name: City
+              key: customfield_10531
+              schema:
+                datatype: string
+            - name: Correction
+              key: customfield_10410
+              schema:
+                datatype: string
+            - name: Transaction Type
+              key: customfield_10532
+              schema:
+                datatype: option
+            - name: _Ease of Exploitation
+              key: customfield_10411
+              schema:
+                datatype: option
+            - name: Professional Services?
+              key: customfield_10522
+              schema:
+                datatype: option
+            - name: Source
+              key: customfield_10401
+              schema:
+                datatype: array
+                items: string
+            - name: EMM/MAM/MDM/UEM
+              key: customfield_10523
+              schema:
+                datatype: array
+                items: option
+            - name: Certificate Common Name
+              key: customfield_10402
+              schema:
+                datatype: string
+            - name: PS Record ID
+              key: customfield_10524
+              schema:
+                datatype: string
+            - name: Certificate Profile
+              key: customfield_10403
+              schema:
+                datatype: string
+            - name: Salesforce Opportunity?
+              key: customfield_10525
+              schema:
+                datatype: option
+            - name: Location
+              key: customfield_10404
+              schema:
+                datatype: array
+                items: string
+            - name: APIs
+              key: customfield_10526
+              schema:
+                datatype: array
+                items: option
+            - name: Certificate Serial Number
+              key: customfield_10405
+              schema:
+                datatype: string
+            - name: Salesforce Customer Opportunity URL
+              key: customfield_10527
+              schema:
+                datatype: string
+            - name: Service
+              key: customfield_10406
+              schema:
+                datatype: array
+                items: string
+            - name: Salesforce Ticket Number
+              key: customfield_10528
+              schema:
+                datatype: string
+            - name: Corresponding Issue
+              key: customfield_10407
+              schema:
+                datatype: string
+            - name: Single Sign On (SAML 2.0)
+              key: customfield_10529
+              schema:
+                datatype: string
+            - name: Root Cause
+              key: customfield_10408
+              schema:
+                datatype: string
+            - name: Port
+              key: customfield_10409
+              schema:
+                datatype: array
+                items: string
+            - name: SCM Instance
+              key: customfield_10520
+              schema:
+                datatype: option
+            - name: Smart Checklist Progress
+              key: customfield_10400
+              schema:
+                datatype: string
+            - name: Complexity
+              key: customfield_10521
+              schema:
+                datatype: option
+            - name: Technical Win
+              key: customfield_10511
+              schema:
+                datatype: array
+                items: option
+            - name: Client Type
+              key: customfield_10512
+              schema:
+                datatype: option
+            - name: Engagement Type
+              key: customfield_10513
+              schema:
+                datatype: option
+            - name: Sales Engineer
+              key: customfield_10514
+              schema:
+                datatype: string
+            - name: Region
+              key: customfield_10515
+              schema:
+                datatype: option
+            - name: Customer Contact Name (Full Name)
+              key: customfield_10516
+              schema:
+                datatype: string
+            - name: Product Type
+              key: customfield_10517
+              schema:
+                datatype: option
+            - name: Onboarding Type
+              key: customfield_10518
+              schema:
+                datatype: option
+            - name: Private CAs
+              key: customfield_10519
+              schema:
+                datatype: array
+                items: option
+            - name: Focus Areas
+              key: customfield_10068
+              schema:
+                datatype: array
+                items: Focus Areas
+            - name: Time
+              key: customfield_10290
+              schema:
+                datatype: number
+            - name: Priority Score
+              key: customfield_10291
+              schema:
+                datatype: number
+            - name: Ease Estimation
+              key: customfield_10292
+              schema:
+                datatype: option
+            - name: Participation
+              key: customfield_10293
+              schema:
+                datatype: string
+            - name: Team Members
+              key: customfield_10294
+              schema:
+                datatype: string
+            - name: Customers
+              key: customfield_10295
+              schema:
+                datatype: string
+            - name: Why do we want this?
+              key: customfield_10296
+              schema:
+                datatype: string
+            - name: How do we implement this change?
+              key: customfield_10297
+              schema:
+                datatype: string
+            - name: Test coverage
+              key: customfield_10298
+              schema:
+                datatype: string
+            - name: Acceptance criteria 2
+              key: customfield_10299
+              schema:
+                datatype: string
+            - name: Category
+              key: customfield_10280
+              schema:
+                datatype: option
+            - name: Effort
+              key: customfield_10281
+              schema:
+                datatype: number
+            - name: Impact Estimation
+              key: customfield_10282
+              schema:
+                datatype: option
+            - name: Confidence Estimation
+              key: customfield_10283
+              schema:
+                datatype: option
+            - name: Phase
+              key: customfield_10284
+              schema:
+                datatype: option
+            - name: Forecasted Uplift
+              key: customfield_10285
+              schema:
+                datatype: string
+            - name: Key Metric(s)
+              key: customfield_10286
+              schema:
+                datatype: array
+                items: option
+            - name: Funnel Stage
+              key: customfield_10287
+              schema:
+                datatype: option
+            - name: E-Com Status
+              key: customfield_10288
+              schema:
+                datatype: option
+            - name: Work item created forms
+              key: customfield_10167
+              schema:
+                datatype: array
+                items: Forms
+            - name: Surface
+              key: customfield_10289
+              schema:
+                datatype: option
+            - name: QA Approval
+              key: customfield_10390
+              schema:
+                datatype: option
+            - name: Auditor
+              key: customfield_10391
+              schema:
+                datatype: string
+            - name: WCR Number (YYMMDDnn)
+              key: customfield_10270
+              schema:
+                datatype: string
+            - name: Security Approval
+              key: customfield_10392
+              schema:
+                datatype: option
+            - name: Teams to Deploy
+              key: customfield_10271
+              schema:
+                datatype: array
+                items: option
+            - name: Goals
+              key: customfield_10030
+              schema:
+                datatype: array
+                items: Goals
+            - name: Deployment
+              key: customfield_10393
+              schema:
+                datatype: option
+            - name: Category
+              key: customfield_10272
+              schema:
+                datatype: option
+            - name: Sentiment
+              key: customfield_10031
+              schema:
+                datatype: array
+                items: sd-sentiment
+            - name: Developers
+              key: customfield_10394
+              schema:
+                datatype: array
+                items: user
+            - name: Found In
+              key: customfield_10273
+              schema:
+                datatype: string
+            - name: Design
+              key: customfield_10032
+              schema:
+                datatype: array
+                items: design.field.name
+            - name: Risk Approval 3
+              key: customfield_10395
+              schema:
+                datatype: option
+            - name: Overall Health
+              key: customfield_10274
+              schema:
+                datatype: option
+            - name: XPT
+              key: customfield_10275
+              schema:
+                datatype: array
+                items: option
+            - name: Project overview key
+              key: customfield_10033
+              schema:
+                datatype: string
+            - name: Customer Account URL
+              key: customfield_10396
+              schema:
+                datatype: string
+            - name: Realized Benefit USD
+              key: customfield_10276
+              schema:
+                datatype: number
+            - name: Project overview status
+              key: customfield_10034
+              schema:
+                datatype: string
+            - name: Progress (%)
+              key: customfield_10397
+              schema:
+                datatype: number
+            - name: Brand(s)
+              key: customfield_10277
+              schema:
+                datatype: array
+                items: option
+            - name: Vulnerability
+              key: customfield_10035
+              schema:
+                datatype: any
+            - name: Checklists
+              key: customfield_10398
+              schema:
+                datatype: string
+            - name: Strategic Pillar
+              key: customfield_10278
+              schema:
+                datatype: option
+            - name: _Checklists
+              key: customfield_10399
+              schema:
+                datatype: string
+            - name: Channel(s)
+              key: customfield_10279
+              schema:
+                datatype: array
+                items: option
+            - name: Commit Description (closest/latest release)
+              key: customfield_10269
+              schema:
+                datatype: string
+            - name: Open forms
+              key: customfield_10027
+              schema:
+                datatype: number
+            - name: Submitted forms
+              key: customfield_10028
+              schema:
+                datatype: number
+            - name: Total forms
+              key: customfield_10029
+              schema:
+                datatype: number
+            - name: Development approval
+              key: customfield_10380
+              schema:
+                datatype: option
+            - name: Security Approver
+              key: customfield_10381
+              schema:
+                datatype: string
+            - name: Compliance Approval
+              key: customfield_10382
+              schema:
+                datatype: option
+            - name: Risk Approver 2
+              key: customfield_10383
+              schema:
+                datatype: string
+            - name: Sprint
+              key: customfield_10020
+              schema:
+                datatype: array
+                items: json
+            - name: Release Type
+              key: customfield_10384
+              schema:
+                datatype: option
+            - name: Flagged
+              key: customfield_10021
+              schema:
+                datatype: array
+                items: option
+            - name: Risk Approval 2
+              key: customfield_10385
+              schema:
+                datatype: option
+            - name: Target start
+              key: customfield_10022
+              schema:
+                datatype: date
+            - name: Risk Approver 3
+              key: customfield_10386
+              schema:
+                datatype: string
+            - name: Target end
+              key: customfield_10023
+              schema:
+                datatype: date
+            - name: Risk Description
+              key: customfield_10387
+              schema:
+                datatype: string
+            - name: '[CHART] Date of First Response'
+              key: customfield_10024
+              schema:
+                datatype: datetime
+            - name: Compliance Approver
+              key: customfield_10388
+              schema:
+                datatype: string
+            - name: Deployment Dependencies
+              key: customfield_10267
+              schema:
+                datatype: string
+            - name: '[CHART] Time in Status'
+              key: customfield_10025
+              schema:
+                datatype: any
+            - name: Deployment By
+              key: customfield_10389
+              schema:
+                datatype: string
+            - name: Code Review & Risk Assessment
+              key: customfield_10268
+              schema:
+                datatype: string
+            - name: Locked forms
+              key: customfield_10026
+              schema:
+                datatype: number
+            - name: Story point estimate
+              key: customfield_10016
+              schema:
+                datatype: number
+            - name: QA Approver
+              key: customfield_10379
+              schema:
+                datatype: string
+            - name: Issue color
+              key: customfield_10017
+              schema:
+                datatype: string
+            - name: Parent Link
+              key: customfield_10018
+              schema:
+                datatype: any
+            - name: Rank
+              key: customfield_10019
+              schema:
+                datatype: any
+            - name: Tenable MAC Address
+              key: customfield_10490
+              schema:
+                datatype: string
+            - name: Tenable Short Description
+              key: customfield_10491
+              schema:
+                datatype: string
+            - name: Customer impact description
+              key: customfield_10370
+              schema:
+                datatype: string
+            - name: Tenable Last Fixed
+              key: customfield_10492
+              schema:
+                datatype: string
+            - name: Risk Approval 1
+              key: customfield_10371
+              schema:
+                datatype: option
+            - name: Public CAs
+              key: customfield_10493
+              schema:
+                datatype: array
+                items: option
+            - name: Post Deployment Approval
+              key: customfield_10372
+              schema:
+                datatype: option
+            - name: Confluence Requirement
+              key: customfield_10494
+              schema:
+                datatype: array
+                items: string
+            - name: Request Type
+              key: customfield_10010
+              schema:
+                datatype: sd-customerrequesttype
+            - name: Development Approver
+              key: customfield_10373
+              schema:
+                datatype: string
+            - name: Delivery Board
+              key: customfield_10495
+              schema:
+                datatype: string
+            - name: Risk Approver 1
+              key: customfield_10374
+              schema:
+                datatype: string
+            - name: Initiative Plan
+              key: customfield_10496
+              schema:
+                datatype: string
+            - name: Epic Status
+              key: customfield_10012
+              schema:
+                datatype: option
+            - name: Links to Releases
+              key: customfield_10375
+              schema:
+                datatype: string
+            - name: Atlassian Project
+              key: customfield_10134
+              schema:
+                datatype: atlas-project
+            - name: Constraint Type
+              key: customfield_10497
+              schema:
+                datatype: option
+            - name: Epic Color
+              key: customfield_10013
+              schema:
+                datatype: string
+            - name: Post Deployment Approver
+              key: customfield_10376
+              schema:
+                datatype: string
+            - name: Next Milestone
+              key: customfield_10498
+              schema:
+                datatype: array
+                items: option
+            - name: Audit
+              key: customfield_10377
+              schema:
+                datatype: option
+            - name: Constraint Date
+              key: customfield_10499
+              schema:
+                datatype: date
+            - name: Start date
+              key: customfield_10015
+              schema:
+                datatype: date
+            - name: Risk
+              key: customfield_10378
+              schema:
+                datatype: option
+            - name: Tenable Hostname
+              key: customfield_10489
+              schema:
+                datatype: string
+            - name: Change type 2
+              key: customfield_10005
+              schema:
+                datatype: option
+            - name: Report Request Type
+              key: customfield_10368
+              schema:
+                datatype: option
+            - name: Change risk
+              key: customfield_10006
+              schema:
+                datatype: option
+            - name: Customer Impact
+              key: customfield_10369
+              schema:
+                datatype: option
+            - name: Change reason
+              key: customfield_10007
+              schema:
+                datatype: option
+            - name: Actual start
+              key: customfield_10008
+              schema:
+                datatype: datetime
+            - name: Actual end
+              key: customfield_10009
+              schema:
+                datatype: datetime
+            - name: Tenable Device Type
+              key: customfield_10480
+              schema:
+                datatype: string
+            - name: Order Number
+              key: customfield_10360
+              schema:
+                datatype: string
+            - name: Tenable Service
+              key: customfield_10481
+              schema:
+                datatype: string
+            - name: GIT Reference/s
+              key: customfield_10361
+              schema:
+                datatype: string
+            - name: Tenable CVE
+              key: customfield_10482
+              schema:
+                datatype: string
+            - name: Product
+              key: customfield_10362
+              schema:
+                datatype: array
+                items: string
+            - name: Tenable Plugin ID
+              key: customfield_10483
+              schema:
+                datatype: string
+            - name: Development
+              key: customfield_10000
+              schema:
+                datatype: any
+            - name: Database Name
+              key: customfield_10363
+              schema:
+                datatype: string
+            - name: Tenable Asset UUID
+              key: customfield_10484
+              schema:
+                datatype: string
+            - name: Team
+              key: customfield_10001
+              schema:
+                datatype: team
+            - name: Source Table Name
+              key: customfield_10364
+              schema:
+                datatype: string
+            - name: Tenable Agent UUID
+              key: customfield_10485
+              schema:
+                datatype: string
+            - name: Organizations
+              key: customfield_10002
+              schema:
+                datatype: array
+                items: sd-customerorganization
+            - name: Patch Order
+              key: customfield_10365
+              schema:
+                datatype: string
+            - name: Tenable Plugin Family
+              key: customfield_10486
+              schema:
+                datatype: string
+            - name: Tenable Protocol
+              key: customfield_10487
+              schema:
+                datatype: string
+            - name: Approvers
+              key: customfield_10003
+              schema:
+                datatype: array
+                items: user
+            - name: Data Type Modification
+              key: customfield_10366
+              schema:
+                datatype: option
+            - name: Tenable VPR Score
+              key: customfield_10488
+              schema:
+                datatype: string
+            - name: Impact
+              key: customfield_10004
+              schema:
+                datatype: option
+            - name: 'Customer Account #'
+              key: customfield_10367
+              schema:
+                datatype: string
+            - name: Notes
+              key: customfield_10357
+              schema:
+                datatype: string
+            - name: Tenable Severity
+              key: customfield_10478
+              schema:
+                datatype: string
+            - name: Data Change Request Type
+              key: customfield_10358
+              schema:
+                datatype: option
+            - name: Tenable CVSSv2 Base Score
+              key: customfield_10479
+              schema:
+                datatype: string
+            - name: Release Version
+              key: customfield_10359
+              schema:
+                datatype: string
+    types:
+        - id: "10037"
+          name: Task
+          handle: Task
+          subtask: false
+        - id: "10039"
+          name: Sub-task
+          handle: Sub-Task
+          subtask: true
+        - id: "10004"
+          name: Story
+          handle: Story
+          subtask: false
+        - id: "10040"
+          name: Bug
+          handle: Bug
+          subtask: false
+        - id: "10000"
+          name: Epic
+          handle: Epic
+          subtask: false
+login: jeremy.sherman@sectigo.com
 project:
-  key: NAP
+    key: NAP
+    type: classic
+server: https://sectigo.atlassian.net
+timezone: America/New_York
