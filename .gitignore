@@ -42,3 +42,17 @@ config/containers/*podman*
 config/packer
 # This would hold actual user-created config files.
 !config/packer/config/
+
+# CLAUDE
+# organization policies
+claude/remote-settings.*
+# caches
+claude/plugins/cache/
+claude/plugins/synced/
+claude/plugins/plugin-directory-cache*
+# Variious state details
+claude/plugins/.install-manifests
+claude/mcp-needs-auth-cache.json
+claude/jobs/
+claude/daemon/
+claude/state/
