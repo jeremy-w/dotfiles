@@ -7,6 +7,9 @@
   - Sapling (`sl`)
   - Git (`git`)
 - When testing, do not mock UI components.
+- Use American English (en-US) spelling and terminology in prose, documentation,
+  and code comments.
+- Use the Oxford comma.
 
 ## Workflow
 Between steps in a plan, `jj commit`, rather than making me manually tease
@@ -28,6 +31,24 @@ followed by a "Now, ..." graf. If fixing a lint, warning, or error, include the
 output for the lint, trimming path components above the repo root to make the
 logs more concise and avoid leaking local environment config.
 
+## References
+Every reference to an issue, pull request, ADR, ticket or commit should take the
+reader there in one step, and say what it is, so nobody has to look it up to
+follow the text.
+
+- **Link it.** GitHub issues and PRs by URL, ADRs to their file on the default
+  branch, Jira keys to the issue's URL. Cite commits by title, not hash.
+- **Write GitHub references in full, as `org/repo#N`.** A bare `#N` is
+  ambiguous once the text leaves its repository (in Jira, Slack, another repo's
+  PR), and even in its own repository it says nothing.
+- **Say what each one is.** Give a short gloss next to the reference, such as
+  "`org/repo#429` (VPC peering)", or name it in the running text, so the
+  sentence reads without following the link.
+- **In code comments, use full URLs.** Review UIs don't link them, but an IDE
+  does. Set them apart from the prose with a blank comment line, as a `- ` list
+  with one labeled reference per line. Keep any marker a repository greps for,
+  such as `TEMPORARY(ADR-0016)`, word for word, and put the URL beside it.
+
 ## Jujutsu
 Jujutsu differs from git in that you are always working in the context of
 a current commit, which is regularly snapshotted. Manipulating commits is far
@@ -45,3 +66,14 @@ The biggest differences that impact work:
   through filters to format/lint, but many checks have a hard assumption that
   the entire working copy is consistent with a single commit, so they don't
   work with this.)
+- **Prefer change IDs to commit hashes.** Commits get rewritten frequently, and
+  their hashes change. Their change IDs don't.
+
+### When generating user stories
+This especially applies after running `/to-spec`.
+
+- Factor out the "As" context as subheads vs repeating.
+- Avoid repeating "I want to"; if needed, have it as an intro before the
+  bullets: "I want to…", then list follows.
+- A "short name" for each story that would work as a task title or concise
+  handle for referring to it in leading bold would further help skimmability.
