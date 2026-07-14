@@ -276,3 +276,5 @@ pyrightconfig.json
 # End of https://www.toptal.com/developers/gitignore/api/python
 
 .pnpm-store/
+
+**/.claude/settings.local.json

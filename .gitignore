@@ -10,6 +10,7 @@ config/wireshark
 config/configstore
 config/eclipse-workspace
 config/ILSpy.xml
+config/1Password/telemetry-enabled
 # Everything but the config file we've added shouldn't be tracked
 config/mssqlcli
 
@@ -48,10 +49,11 @@ config/packer
 claude/remote-settings.*
 # caches
 claude/plugins/cache/
-claude/plugins/synced/
 claude/plugins/plugin-directory-cache*
-# Variious state details
+claude/plugins/synced/
+# Various state details
 claude/plugins/.install-manifests
+claude/plugins/store/
 claude/mcp-needs-auth-cache.json
 claude/jobs/
 claude/daemon/
