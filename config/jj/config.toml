@@ -162,4 +162,8 @@ git_push_bookmark = 'slugify(description)'
 # Just running `jj` now logs. You can also pass flags, e.g. `jj -s`.
 default-command = "log"
 diff-editor = ":builtin"
-conflict-marker-style = "git"
+# Use the default conflict marker style.
+# The key to reading it is that %%% intros a diff with the base,
+# while +++ intros a snapshot (used when the diff is not informative).
+# The base is NOT shown except by inference from the diffs, unfortunately.
+conflict-marker-style = "diff"
