@@ -7,7 +7,9 @@ cursor-style-blink = false
 
 font-family = "Victor Mono"
 font-size = 16
-font-style = Bold
+
+# Fix letters looking too thin and hard to read:
+font-thicken = true
 
 link-previews = true
 
