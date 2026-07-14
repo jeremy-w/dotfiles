@@ -38,7 +38,8 @@
     ]
   },
   "enabledPlugins": {
-    "mattpocock-skills@mattpocock": true
+    "mattpocock-skills@mattpocock": true,
+    "workstreams@isara-advance-planning": true
   },
   "extraKnownMarketplaces": {
     "mattpocock": {
@@ -46,12 +47,20 @@
         "source": "github",
         "repo": "mattpocock/skills"
       }
+    },
+    "isara-advance-planning": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/sectigo/isara-advance-planning.git"
+      }
     }
   },
-  "theme": "dark",
   "pluginConfigs": {
     "agents-md@builtin": {
-      "options": { "instructionFiles": "claude-md-and-agents-md" }
+      "options": {
+        "instructionFiles": "claude-md-and-agents-md"
+      }
     }
-  }
+  },
+  "theme": "dark"
 }

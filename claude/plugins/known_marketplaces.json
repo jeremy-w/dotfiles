@@ -13,6 +13,22 @@
       "repo": "anthropics/claude-plugins-official"
     },
     "installLocation": "/Users/jeremy/.claude/plugins/marketplaces/claude-plugins-official",
-    "lastUpdated": "2026-09-21T14:43:57.807Z"
+    "lastUpdated": "2026-10-29T19:34:32.004Z"
+  },
+  "app-dev": {
+    "source": {
+      "source": "github",
+      "repo": "sectigo/app-dev"
+    },
+    "installLocation": "/Users/jeremy/.claude/plugins/marketplaces/app-dev",
+    "lastUpdated": "2026-09-25T19:19:44.754Z"
+  },
+  "isara-advance-planning": {
+    "source": {
+      "source": "git",
+      "url": "https://github.com/sectigo/isara-advance-planning.git"
+    },
+    "installLocation": "/Users/jeremy/.claude/plugins/marketplaces/isara-advance-planning",
+    "lastUpdated": "2026-10-21T18:50:01.485Z"
   }
 }

@@ -10,6 +10,16 @@
         "lastUpdated": "2026-09-18T21:34:03.821Z",
         "gitCommitSha": "c55ee46073ed923f86ce59a5eb3b6d895095d1b7"
       }
+    ],
+    "workstreams@isara-advance-planning": [
+      {
+        "scope": "user",
+        "installPath": "/Users/jeremy/.claude/plugins/cache/isara-advance-planning/workstreams/0.1.0",
+        "version": "0.1.0",
+        "installedAt": "2026-10-15T19:55:36.292Z",
+        "lastUpdated": "2026-10-15T19:55:36.292Z",
+        "gitCommitSha": "494f75cbcf26e764b55c17cea463f54ea95b06b7"
+      }
     ]
   }
 }
