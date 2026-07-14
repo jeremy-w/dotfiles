@@ -89,7 +89,7 @@ key = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDBZPP/147Kek3NgN/52OvJZIuh7mvMrX/3nh
 ## You can also use a path instead of embedding the key
 # key = "~/.ssh/id_for_signing.pub"
 backends.ssh.program = "/Applications/1Password.app/Contents/MacOS/op-ssh-sign"
-# backends.ssh.allowed-signers = "~/.ssh/allowed_signers"
+backends.ssh.allowed-signers = "~/.ssh/allowed_signers"
 
 [snapshot]
 auto-update-stale = true
@@ -168,3 +168,4 @@ diff-editor = ":builtin"
 # while +++ intros a snapshot (used when the diff is not informative).
 # The base is NOT shown except by inference from the diffs, unfortunately.
 conflict-marker-style = "diff"
+show-cryptographic-signatures = true
